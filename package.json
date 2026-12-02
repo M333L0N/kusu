@@ -1,0 +1,21 @@
+{
+  "name": "kusu",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "bank": "node scripts/build-bank.ts",
+    "verify": "node scripts/verify-bank.ts",
+    "audit": "node scripts/audit-bank.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "~5.9.2",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  }
+}

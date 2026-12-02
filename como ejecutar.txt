@@ -1,0 +1,2 @@
+cd c:\dev\kusu
+npm run dev          # http://localhost:5173
